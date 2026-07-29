@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- peanut body -->
+    <path
+        android:fillColor="#E8364F"
+        android:pathData="M54,22 C42,22 34,32 34,44 C34,52 38,58 44,62 C38,66 34,72 34,80 C34,92 42,100 54,100 C66,100 74,92 74,80 C74,72 70,66 64,62 C70,58 74,52 74,44 C74,32 66,22 54,22 Z" />
+    <!-- highlight -->
+    <path
+        android:fillColor="#FF9F1C"
+        android:pathData="M46,40 C42,44 42,52 46,56 C48,50 50,44 46,40 Z" />
+    <!-- brush tip -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M68,70 L84,52 L88,56 L72,74 Z" />
+</vector>
